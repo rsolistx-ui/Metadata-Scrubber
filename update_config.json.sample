@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "feed_url": "https://raw.githubusercontent.com/YOURUSERNAME/YOURREPO/main/rules.json",
+  "feed_url": "https://raw.githubusercontent.com/rsolistx-ui/Metadata-Scrubber/refs/heads/main/rules.json",
   "feed_mode": "raw",
   "check_interval_hours": 24,
   "require_signature": false,
