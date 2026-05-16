@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "version": "2026.05.16.1",
+  "released_at": "2026-05-16T00:00:00Z",
+  "engine_min": "1.0.0",
+  "notes": "Personal scrubbing ruleset hosted on GitHub. No signature verification - source of truth is the GitHub raw URL.",
+  "image": {
+    "rebuild_from_pixels": true,
+    "drop_info_keys": [
+      "exif",
+      "icc_profile",
+      "photoshop",
+      "XML:com.adobe.xmp",
+      "xmp",
+      "iptc",
+      "comment",
+      "dpi",
+      "gamma",
+      "chromaticity",
+      "srgb",
+      "transparency",
+      "background",
+      "Software",
+      "Description",
+      "Author",
+      "Copyright",
+      "Source",
+      "Disclaimer",
+      "Warning",
+      "Title",
+      "Creation Time"
+    ],
+    "drop_png_text_chunks": true,
+    "drop_extra_apps_segments": true
+  },
+  "pdf": {
+    "remove_info_dict": true,
+    "clear_xmp": true,
+    "page_keys_remove": [
+      "/Metadata",
+      "/PieceInfo",
+      "/LastModified",
+      "/B"
+    ],
+    "annotation_keys_remove": [
+      "/T",
+      "/M",
+      "/CreationDate",
+      "/NM",
+      "/Subj",
+      "/RC",
+      "/Popup",
+      "/IRT"
+    ],
+    "root_keys_remove": [
+      "/Metadata",
+      "/PieceInfo"
+    ],
+    "deterministic_id": true,
+    "strip_form_field_authors": true
+  },
+  "ooxml": {
+    "files_remove_exact": [
+      "docProps/custom.xml"
+    ],
+    "files_remove_glob": [
+      "docProps/thumbnail.*",
+      "customXml/*"
+    ],
+    "empty_core_xml": true,
+    "app_xml_fields_strip": [
+      "Template",
+      "Manager",
+      "Company",
+      "HyperlinkBase",
+      "AppVersion",
+      "TotalTime",
+      "DocSecurity",
+      "LinksUpToDate",
+      "SharedDoc",
+      "HyperlinksChanged",
+      "ScaleCrop",
+      "TitlesOfParts",
+      "HeadingPairs",
+      "Application",
+      "PresentationFormat",
+      "Slides",
+      "Notes",
+      "HiddenSlides",
+      "MMClips",
+      "Words",
+      "Characters",
+      "CharactersWithSpaces",
+      "Lines",
+      "Paragraphs",
+      "Pages"
+    ],
+    "revision_attribute_patterns": [
+      "\\sw:author=\"[^\"]*\"",
+      "\\sw:initials=\"[^\"]*\"",
+      "\\sw:date=\"[^\"]*\"",
+      "\\sw15:author=\"[^\"]*\"",
+      "\\sw15:userId=\"[^\"]*\"",
+      "\\sw16cid:durableId=\"[^\"]*\"",
+      "\\sw16cex:dateUtc=\"[^\"]*\"",
+      "\\sauthor=\"[^\"]*\"",
+      "\\sinitials=\"[^\"]*\"",
+      "\\slastModifiedBy=\"[^\"]*\"",
+      "\\screatedBy=\"[^\"]*\"",
+      "\\sxr:uid=\"[^\"]*\""
+    ],
+    "normalize_zip_timestamps": true,
+    "strip_thumbnail_content_types": true
+  },
+  "odf": {
+    "files_remove_glob": [
+      "Thumbnails/*"
+    ],
+    "empty_meta_xml": true,
+    "normalize_zip_timestamps": true
+  },
+  "audio": {
+    "clear_all_tags": true,
+    "strip_padding": true
+  }
+}
